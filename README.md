@@ -29,6 +29,25 @@ Antes de iniciar o minicurso, é necessário ter instalado as seguintes ferramen
 
 - `pandas`
 - `openpyxl`
+- `ipykernel` (permite rodar o caderno no VS Code)
+
+Crie um ambiente virtual com o `venv` e ative:
+
+```bash
+python -m venv .venv
+
+# Windows
+.venv\Scripts\activate
+
+# Linux ou macOS
+source .venv/bin/activate
+```
+
+Com o ambiente ativo, instale as bibliotecas com o `pip`:
+
+```bash
+pip install pandas openpyxl ipykernel
+```
 
 ---
 
