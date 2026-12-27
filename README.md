@@ -17,7 +17,7 @@ Antes de iniciar o minicurso, é necessário ter instalado as seguintes ferramen
 
 ### 🧰 Ferramentas
 
-- Python
+- Python 3.15 ou superior
 - Visual Studio Code
 
 ### 🧩 Extensões para VS Code
