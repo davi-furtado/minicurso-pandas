@@ -93,13 +93,27 @@ The full content, with code, is in the [Portuguese README](README.md#conteúdo-d
 
 ## Development
 
-All the material is in the root of the repository:
+### Structure
 
-| File | Description |
-| --- | --- |
-| `cartilha.ipynb` | Notebook with the class examples |
-| `slides.pptx` | Class slides |
-| `vendas.xlsx`, `vendas_dezembro.xlsx`, `gerentes.xlsx`, `ex_ffill().xlsx` | Spreadsheets used in the examples |
+Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); the comments were added by hand:
+
+```text
+minicurso-pandas/
+├── docs/
+│   └── capa.webp
+├── .dockerignore
+├── .editorconfig
+├── cartilha.ipynb        # notebook with the class examples
+├── Dockerfile            # Docker image
+├── en.md
+├── ex_ffill().xlsx       # spreadsheet used in the examples
+├── gerentes.xlsx         # spreadsheet used in the examples
+├── LICENSE
+├── README.md             # this README in Portuguese
+├── slides.pptx           # class slides
+├── vendas.xlsx           # spreadsheet used in the examples
+└── vendas_dezembro.xlsx  # spreadsheet used in the examples
+```
 
 ## Release history
 

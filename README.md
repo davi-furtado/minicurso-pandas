@@ -253,13 +253,27 @@ Muitas funções do Pandas aceitam o argumento `inplace=True`, que aplica a modi
 
 ## Desenvolvimento
 
-O material fica todo na raiz do repositório:
+### Estrutura
 
-| Arquivo | Descrição |
-| --- | --- |
-| `cartilha.ipynb` | Caderno com os exemplos da aula |
-| `slides.pptx` | Slides da aula |
-| `vendas.xlsx`, `vendas_dezembro.xlsx`, `gerentes.xlsx`, `ex_ffill().xlsx` | Planilhas usadas nos exemplos |
+Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); os comentários foram acrescentados à mão:
+
+```text
+minicurso-pandas/
+├── docs/
+│   └── capa.webp
+├── .dockerignore
+├── .editorconfig
+├── cartilha.ipynb        # caderno com os exemplos da aula
+├── Dockerfile            # imagem Docker
+├── en.md                 # este README em inglês
+├── ex_ffill().xlsx       # planilha usada nos exemplos
+├── gerentes.xlsx         # planilha usada nos exemplos
+├── LICENSE
+├── README.md
+├── slides.pptx           # slides da aula
+├── vendas.xlsx           # planilha usada nos exemplos
+└── vendas_dezembro.xlsx  # planilha usada nos exemplos
+```
 
 ## Histórico de versões
 
