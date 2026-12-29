@@ -263,6 +263,7 @@ minicurso-pandas/
 │   └── capa.webp
 ├── .dockerignore
 ├── .editorconfig
+├── .gitattributes
 ├── cartilha.ipynb        # caderno com os exemplos da aula
 ├── Dockerfile            # imagem Docker
 ├── en.md                 # este README em inglês

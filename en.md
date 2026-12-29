@@ -103,6 +103,7 @@ minicurso-pandas/
 │   └── capa.webp
 ├── .dockerignore
 ├── .editorconfig
+├── .gitattributes
 ├── cartilha.ipynb        # notebook with the class examples
 ├── Dockerfile            # Docker image
 ├── en.md
