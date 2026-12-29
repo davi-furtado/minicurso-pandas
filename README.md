@@ -1,31 +1,51 @@
 <div align="center">
 
-# 🐼 Pandas
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+# Minicurso de Pandas
 
 _Pandas na prática: usando Python para análise de dados._
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=for-the-badge)](LICENSE)
+
+🇧🇷 Português | [🇺🇸 English](en.md)
+
 </div>
+
+## Sobre
 
 Este repositório contém os arquivos utilizados no minicurso de introdução ao **Pandas**, ministrado por **Davi Reis Furtado** e **Gabriel de Almeida Dias**. O objetivo é apresentar os principais conceitos e comandos da biblioteca **Pandas**, amplamente utilizada para análise de dados em Python.
 
-## 👨🏽‍💻 Pré-requisitos
+Foi dado na XIII Mostra do Conhecimento do IFF Bom Jesus do Itabapoana, em 2025.
 
-Antes de iniciar o minicurso, é necessário ter instalado as seguintes ferramentas
+![Caderno do minicurso aberto no Jupyter, com um DataFrame de vendas](docs/capa.webp)
 
-### 🧰 Ferramentas
+## Funcionalidades
+
+- Caderno com exemplos prontos para executar.
+- Planilhas para praticar leitura, limpeza e junção de dados.
+- Slides da aula.
+- Resumo dos principais comandos neste README.
+
+## Instalação
+
+```bash
+git clone https://github.com/davi-furtado/minicurso-pandas.git
+cd minicurso-pandas
+```
+
+### Ferramentas
 
 - Python 3.15 ou superior
 - Visual Studio Code
 
-### 🧩 Extensões para VS Code
+### Extensões para VS Code
 
 - Jupyter Notebook (possibilita manipular _Jupyter Notebooks_ [arquivos `.ipynb`])
 - Office Viewer (opcional, possibilita visualizar arquivos `.xlsx` e `.xls`)
 
-### 📦 Bibliotecas Python
+### Bibliotecas Python
 
 - `pandas`
 - `openpyxl`
@@ -49,9 +69,13 @@ Com o ambiente ativo, instale as bibliotecas com o `pip`:
 pip install pandas openpyxl ipykernel
 ```
 
----
+## Como usar
 
-## 📚 Conteúdo do Minicurso
+1. Abra a pasta no VS Code e o arquivo `cartilha.ipynb`.
+2. Selecione o ambiente `.venv` como kernel do caderno.
+3. Execute as células na ordem, acompanhando os slides.
+
+## Conteúdo do minicurso
 
 ### 1. Introdução ao Pandas
 
@@ -216,8 +240,35 @@ pip install pandas openpyxl ipykernel
 
 Muitas funções do Pandas aceitam o argumento `inplace=True`, que aplica a modificação diretamente no DataFrame, sem precisar reatribuir
 
----
+## Desenvolvimento
+
+O material fica todo na raiz do repositório:
+
+| Arquivo | Descrição |
+| --- | --- |
+| `cartilha.ipynb` | Caderno com os exemplos da aula |
+| `slides.pptx` | Slides da aula |
+| `vendas.xlsx`, `vendas_dezembro.xlsx`, `gerentes.xlsx`, `ex_ffill().xlsx` | Planilhas usadas nos exemplos |
+
+## Histórico de versões
+
+Ainda não há versões publicadas. Todas as mudanças estão no [histórico de commits](https://github.com/davi-furtado/minicurso-pandas/commits/main).
+
+## Como contribuir
+
+Encontrou um erro ou tem uma ideia? Abra uma [issue](https://github.com/davi-furtado/minicurso-pandas/issues). Para enviar uma mudança:
+
+1. Faça um [fork](https://github.com/davi-furtado/minicurso-pandas/fork) do repositório.
+2. Crie um branch: `git checkout -b minha-mudanca`.
+3. Faça o commit: `git commit -m "Descreva a mudança"`.
+4. Envie o branch: `git push origin minha-mudanca`.
+5. Abra um pull request.
+
+## Autores
+
+- [Davi Reis Furtado](https://github.com/davi-furtado)
+- Gabriel de Almeida Dias
 
 ## Licença
 
-Este projeto está sob a licença [MIT](/LICENSE).
+Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
