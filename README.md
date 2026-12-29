@@ -69,6 +69,17 @@ Com o ambiente ativo, instale as bibliotecas com o `pip`:
 pip install pandas openpyxl ipykernel
 ```
 
+### Com Docker
+
+Em vez dos passos acima, com o [Docker](https://docs.docker.com/get-started/get-docker/) instalado, rode na pasta do projeto:
+
+```bash
+docker build -t minicurso-pandas .
+docker run --rm -p 8888:8888 -v "${PWD}:/home/app/minicurso" minicurso-pandas
+```
+
+Abra o endereço com `127.0.0.1:8888` que aparece no terminal e, no JupyterLab, o arquivo `cartilha.ipynb`. As mudanças ficam na sua pasta.
+
 ## Como usar
 
 1. Abra a pasta no VS Code e o arquivo `cartilha.ipynb`.
