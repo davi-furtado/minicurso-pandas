@@ -4,10 +4,11 @@
 
 _Pandas na prática: usando Python para análise de dados._
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green?style=for-the-badge)](LICENSE)
+<img src="docs/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
+<img src="docs/icons/pandas.svg" width="48" height="48" alt="pandas" title="pandas" />
+<img src="docs/icons/jupyter.svg" width="48" height="48" alt="Jupyter" title="Jupyter" />
+
+[![Licença MIT](docs/icons/licenca-mit.svg)](LICENSE)
 
 🇧🇷 Português | [🇺🇸 English](en.md)
 
@@ -255,11 +256,12 @@ Muitas funções do Pandas aceitam o argumento `inplace=True`, que aplica a modi
 
 ### Estrutura
 
-Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); os comentários foram acrescentados à mão:
+Gerada com o [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n -i "docs/icons/*"`); os comentários foram acrescentados à mão:
 
 ```text
 minicurso-pandas/
 ├── docs/
+│   ├── icons/            # imagens deste README e os links delas
 │   └── capa.webp
 ├── .dockerignore
 ├── .editorconfig
