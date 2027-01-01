@@ -4,10 +4,9 @@
 
 _Pandas na prática: usando Python para análise de dados._
 
-<img src="docs/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
-<img src="docs/icons/pandas.svg" width="48" height="48" alt="pandas" title="pandas" />
-<img src="docs/icons/jupyter.svg" width="48" height="48" alt="Jupyter" title="Jupyter" />
-
+![Python](docs/icons/python.svg)
+![pandas](docs/icons/pandas.svg)
+![Jupyter](docs/icons/jupyter.svg)
 [![Licença MIT](docs/icons/licenca-mit.svg)](LICENSE)
 
 🇧🇷 Português | [🇺🇸 English](en.md)
