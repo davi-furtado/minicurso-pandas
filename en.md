@@ -4,10 +4,11 @@
 
 _Pandas in practice: using Python for data analysis._
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-[![License MIT](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
+<img src="docs/icons/python.svg" width="48" height="48" alt="Python" title="Python" />
+<img src="docs/icons/pandas.svg" width="48" height="48" alt="pandas" title="pandas" />
+<img src="docs/icons/jupyter.svg" width="48" height="48" alt="Jupyter" title="Jupyter" />
+
+[![License MIT](docs/icons/license-mit.svg)](LICENSE)
 
 [🇧🇷 Português](README.md) | 🇺🇸 English
 
@@ -95,11 +96,12 @@ The full content, with code, is in the [Portuguese README](README.md#conteúdo-d
 
 ### Structure
 
-Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n`); the comments were added by hand:
+Generated with [PyleTree](https://github.com/davi-furtado/pyletree) (`pyletree -git -d -n -i "docs/icons/*"`); the comments were added by hand:
 
 ```text
 minicurso-pandas/
 ├── docs/
+│   ├── icons/            # images of this README and their links
 │   └── capa.webp
 ├── .dockerignore
 ├── .editorconfig
